@@ -127,3 +127,7 @@ Mac은 `./uninstall.sh`, 윈도우는 `uninstall.cmd`를 실행합니다. 자동
 ```bash
 python3 -m unittest discover -s tests
 ```
+
+## 라이선스
+
+[MIT](LICENSE). 저작권 표시만 남기면 자유롭게 쓰고, 고치고, 다시 배포할 수 있습니다.
